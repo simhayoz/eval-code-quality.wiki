@@ -4,6 +4,8 @@ Checks the class name, variable name, etc. by group of modifiers (_private_, _pu
 * Both end character are not a dollar or an underscore, or they are equal
 * The rest of the name respect the same convention (see the possible convention below
 
+***
+
 ## Start character property
 * `_`
 * `$`
