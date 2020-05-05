@@ -1,8 +1,8 @@
 # The naming check
 Checks the class name, variable name, etc. by group of modifiers (_private_, _public_, etc.) the following way:
 * Both start characters are of the same type (i.e. both a letter, a digit, a dollar or an underscore)
-* Both end character are not a dollar or an underscore, or they are equal
-* The rest of the name respect the same convention (see the possible convention below
+* Both end character are neither a dollar nor an underscore, or they are equal
+* The rest of the name respect the same convention (see the possible convention below)
 
 ***
 
