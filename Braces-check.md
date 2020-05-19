@@ -1,4 +1,4 @@
-# The braces check
+# Braces check
 Checks the following properties:
 1. Closing brace is aligned with parent element
 2. All opening brace respect the same style namely one of:
