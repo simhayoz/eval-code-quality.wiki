@@ -1,4 +1,4 @@
-# The bracket matching check
+# The curly bracket check
 Checks the following properties:
 1. Closing bracket is aligned with parent element
 2. All opening bracket respect the same style namely one of:
